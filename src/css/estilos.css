@@ -1,0 +1,206 @@
+:root {
+  --roxo-escuro: #0b0018;
+  --roxo-principal: #6d28d9;
+  --roxo-hover: #4c1d95;
+  --roxo-claro: #ede9fe;
+  --texto-claro: #f5f3ff;
+  --cinza-cartao: #f8f7fb;
+  --verde-preco: #22c55e;
+}
+
+
+body {
+	font-family: "Roboto", sans-serif;
+	background-color: #0b0018;
+	color: var(--texto-claro);
+}
+
+/* HEADER */
+
+.logo {
+	max-width: 250px;
+}
+
+.cabecalho {
+	background: linear-gradient(90deg, #0b0018, #1a0033);
+	display: flex;
+	justify-content: center;
+	padding: 14px;
+	margin-bottom: 60px;
+}
+
+/* CONTAINER */
+.container {
+	max-width: 1170px;
+	margin: 0 auto;
+}
+
+/* TÍTULO */
+.container .produtos {
+	color: var(--roxo-principal);
+	font-size: 26px;
+	font-weight: 600;
+	margin-bottom: 32px;
+	letter-spacing: 3px;
+}
+
+/* FILTROS */
+.container .filtros {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	margin-bottom: 32px;
+	gap: 20px;
+}
+
+.container .categorias-cartas,
+.container .preco-cartas {
+	display: flex;
+	flex-direction: column;
+	width: 40%;
+}
+
+.container label {
+	letter-spacing: 2px;
+	font-weight: 600;
+	color: #c4b5fd;
+}
+
+.container .categorias-cartas select,
+.container .preco-cartas input {
+	padding: 16px;
+	border-radius: 6px;
+	border: 2px solid var(--roxo-principal);
+	background-color: var(--roxo-claro);
+	color: #1e1b4b;
+	height: 52px;
+}
+
+.container select.categoria {
+	appearance: none;
+	background: url(../imagens/seta-para-baixo.png) 97% center no-repeat;
+	background-color: var(--roxo-claro);
+}
+
+/* BORDA ATIVA AO CLICAR EM CATEGORIA OU PREÇO */
+.container .categorias-cartas select:focus,
+.container .preco-cartas input:focus {
+  border: 2px solid var(--roxo-hover);
+  outline: none;
+}
+
+
+/* BOTÃO FILTRAR */
+.container .filtros .btn-filtrar {
+	border: none;
+	background: linear-gradient(135deg, #6d28d9, #4c1d95);
+	color: var(--texto-claro);
+	padding: 16px 32px;
+	font-weight: 600;
+	align-self: end;
+	width: 177px;
+	height: 52px;
+	cursor: pointer;
+	letter-spacing: 2px;
+	border-radius: 6px;
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.container .filtros .btn-filtrar:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(109, 40, 217, 0.4);
+}
+
+/* CARTAS */
+
+.container .cartas {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 32px;
+	margin-top: 32px;
+}
+
+.container .cartas .carta {
+	max-width: 365px;
+	background-color: var(--cinza-cartao);
+	border: 2px solid var(--roxo-hover);	
+	border-radius: 20px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+	overflow: hidden;
+	transition: transform 0.3s;
+}
+
+.container .cartas .carta:hover {
+	transform: scale(1.03);
+}
+
+.container .carta img {
+	width: 100%;
+	padding: 20px;
+}
+
+/* INFO CARTA */
+.container .carta .informacoes {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	background-color: #ffffff;
+	padding: 20px;
+	border-bottom-left-radius: 20px;
+	border-bottom-right-radius: 20px;
+}
+
+.container .carta .informacoes .nome-personagem {
+	font-size: 24px;
+	font-weight: 700;
+	color: #1e1b4b;
+}
+
+.container .carta .informacoes .categoria {
+	color: #6b7280;
+	font-weight: 600;
+}
+
+.container .carta .informacoes .preco {
+	font-size: 24px;
+	letter-spacing: 2px;
+	font-weight: 700;
+	color: var(--verde-preco);
+}
+
+/* BOTÃO COMPRAR */
+.container .carta .informacoes .btn-comprar {
+	color: var(--texto-claro);
+	background: linear-gradient(135deg, #6d28d9, #4c1d95);
+	padding: 16px;
+	border-radius: 6px;
+	letter-spacing: 2px;
+	transition: 0.3s;
+	text-align: center;
+	text-decoration: none;
+}
+
+.container .carta .informacoes .btn-comprar:hover {
+	box-shadow: 0 6px 18px rgba(109, 40, 217, 0.5);
+	transform: translateY(-2px);
+}
+
+/* RODAPÉ */
+.rodape {
+	background: linear-gradient(90deg, #1a0033, #0b0018);
+	display: flex;
+	justify-content: center;
+	color: var(--texto-claro);
+	padding: 24px;
+	margin-top: 60px;
+	letter-spacing: 2px;
+}
+
+/* VISIBILIDADE */
+.esconder {
+	display: none;
+}
+
+.mostrar {
+	display: block;
+}
